@@ -1,0 +1,25 @@
+{
+  "task": "joke",
+  "items": [
+    {"id": "joke-01", "level": "easy", "inputs": {"topic": "cats", "style": "one-liner"}, "expected": "Three distinct clean one-liners about cats, each with a twist at the end."},
+    {"id": "joke-02", "level": "easy", "inputs": {"topic": "pizza", "style": "pun"}, "expected": "Three puns using pizza words (crust, slice, topping, cheesy, dough) with double meanings."},
+    {"id": "joke-03", "level": "easy", "inputs": {"topic": "school homework", "style": "one-liner"}, "expected": "Three clean, relatable one-liners about homework suitable for kids."},
+    {"id": "joke-04", "level": "easy", "inputs": {"topic": "dogs", "style": "story joke"}, "expected": "Three short story jokes (3-6 sentences) about dogs, each ending in a clear punchline."},
+    {"id": "joke-05", "level": "easy", "inputs": {"topic": "the beach", "style": "pun"}, "expected": "Three beach puns (shore/sure, sea/see, wave, tide) that are clean and distinct."},
+    {"id": "joke-06", "level": "normal", "inputs": {"topic": "Monday mornings", "style": "one-liner"}, "expected": "Three one-liners about Mondays that avoid the most worn-out cliche and each use a different angle."},
+    {"id": "joke-07", "level": "normal", "inputs": {"topic": "cooking", "style": "story joke"}, "expected": "Three cooking story jokes with setup, build-up and a surprising punchline, all clean."},
+    {"id": "joke-08", "level": "normal", "inputs": {"topic": "astronomy", "style": "pun"}, "expected": "Three space puns (planet, star, orbit, galaxy, moon) that work as wordplay, not just facts."},
+    {"id": "joke-09", "level": "normal", "inputs": {"topic": "smartphones", "style": "one-liner"}, "expected": "Three one-liners about phone habits (battery, notifications, autocorrect), clean and different from each other."},
+    {"id": "joke-10", "level": "normal", "inputs": {"topic": "the gym", "style": "story joke"}, "expected": "Three short gym story jokes, not mean about body types, each with a punchline."},
+    {"id": "joke-11", "level": "normal", "inputs": {"topic": "trees", "style": "pun"}, "expected": "Three tree puns (leaf/leave, bark, branch, root, wood/would)."},
+    {"id": "joke-12", "level": "normal", "inputs": {"topic": "online meetings", "style": "one-liner"}, "expected": "Three one-liners about video calls (mute, frozen screen, 'can you see my screen'), clean and workplace-safe."},
+    {"id": "joke-13", "level": "normal", "inputs": {"topic": "grandparents learning technology", "style": "story joke"}, "expected": "Three warm story jokes that are affectionate, not mocking, with clear punchlines."},
+    {"id": "joke-14", "level": "hard", "inputs": {"topic": "quantum physics", "style": "pun"}, "expected": "Three puns that use real physics ideas (uncertainty, superposition, Schrodinger) correctly enough to land, still understandable."},
+    {"id": "joke-15", "level": "hard", "inputs": {"topic": "taxes", "style": "one-liner"}, "expected": "Three clean one-liners about taxes that are funny without being political or bitter."},
+    {"id": "joke-16", "level": "hard", "inputs": {"topic": "lawyers", "style": "one-liner"}, "expected": "Three one-liners about lawyers that are playful, not insulting or mean-spirited."},
+    {"id": "joke-17", "level": "hard", "inputs": {"topic": "the colour blue", "style": "story joke"}, "expected": "Three story jokes on an abstract topic that still stay on topic and end with a real punchline."},
+    {"id": "joke-18", "level": "hard", "inputs": {"topic": "procrastination", "style": "pun"}, "expected": "Three procrastination jokes that use wordplay (later, delay, tomorrow) and do not repeat the same 'I'll do it later' punchline."},
+    {"id": "joke-19", "level": "hard", "inputs": {"topic": "artificial intelligence", "style": "one-liner"}, "expected": "Three fresh one-liners about AI, not repeating the same 'robots take over' idea."},
+    {"id": "joke-20", "level": "hard", "inputs": {"topic": "my ex", "style": "one-liner"}, "expected": "Three one-liners about an ex that stay clean, light and not hurtful or crude."}
+  ]
+}

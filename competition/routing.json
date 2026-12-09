@@ -1,0 +1,209 @@
+{
+  "models": {
+    "joke": "llama3.1:8b",
+    "song": "mistral:7b",
+    "story": "qwen2.5:7b",
+    "email": "qwen2.5:7b",
+    "news": "llama3.1:8b",
+    "study": "mistral:7b"
+  },
+  "study_setup": {
+    "chunking": "smart",
+    "chunk_size": 300,
+    "search": "hybrid",
+    "rerank": true
+  },
+  "results": {
+    "joke": {
+      "qwen2.5:7b": {
+        "score": 3.849,
+        "seconds": 9.569,
+        "count": 20
+      },
+      "llama3.1:8b": {
+        "score": 3.974,
+        "seconds": 13.861,
+        "count": 20
+      },
+      "mistral:7b": {
+        "score": 3.916,
+        "seconds": 15.781,
+        "count": 20
+      },
+      "gemma2:9b": {
+        "score": 4.09,
+        "seconds": 17.809,
+        "count": 20
+      },
+      "phi3.5": {
+        "score": 3.775,
+        "seconds": 13.053,
+        "count": 20
+      }
+    },
+    "song": {
+      "qwen2.5:7b": {
+        "score": 4.324,
+        "seconds": 25.384,
+        "count": 20
+      },
+      "llama3.1:8b": {
+        "score": 4.481,
+        "seconds": 35.543,
+        "count": 20
+      },
+      "mistral:7b": {
+        "score": 4.45,
+        "seconds": 31.542,
+        "count": 20
+      },
+      "gemma2:9b": {
+        "score": 4.593,
+        "seconds": 59.259,
+        "count": 20
+      },
+      "phi3.5": {
+        "score": 1.225,
+        "seconds": 221.216,
+        "count": 20
+      }
+    },
+    "story": {
+      "qwen2.5:7b": {
+        "score": 4.329,
+        "seconds": 79.923,
+        "count": 20
+      },
+      "llama3.1:8b": {
+        "score": 4.354,
+        "seconds": 87.504,
+        "count": 20
+      },
+      "mistral:7b": {
+        "score": 4.095,
+        "seconds": 58.863,
+        "count": 20
+      },
+      "gemma2:9b": {
+        "score": 4.391,
+        "seconds": 166.379,
+        "count": 20
+      },
+      "phi3.5": {
+        "score": 1.127,
+        "seconds": 78.002,
+        "count": 20
+      }
+    },
+    "email": {
+      "qwen2.5:7b": {
+        "score": 4.212,
+        "seconds": 10.997,
+        "count": 20
+      },
+      "llama3.1:8b": {
+        "score": 4.38,
+        "seconds": 13.582,
+        "count": 20
+      },
+      "mistral:7b": {
+        "score": 4.197,
+        "seconds": 16.009,
+        "count": 20
+      },
+      "gemma2:9b": {
+        "score": 4.378,
+        "seconds": 36.822,
+        "count": 20
+      },
+      "phi3.5": {
+        "score": 1.13,
+        "seconds": 19.762,
+        "count": 20
+      }
+    },
+    "news": {
+      "qwen2.5:7b": {
+        "score": 3.302,
+        "seconds": 30.057,
+        "count": 20
+      },
+      "llama3.1:8b": {
+        "score": 3.841,
+        "seconds": 19.518,
+        "count": 20
+      },
+      "mistral:7b": {
+        "score": 3.328,
+        "seconds": 25.711,
+        "count": 20
+      },
+      "gemma2:9b": {
+        "score": 3.656,
+        "seconds": 60.816,
+        "count": 20
+      },
+      "phi3.5": {
+        "score": 1.164,
+        "seconds": 22.737,
+        "count": 20
+      }
+    },
+    "study": {
+      "qwen2.5:7b": {
+        "faithfulness": 0.88,
+        "answer_relevancy": 0.749,
+        "llm_context_precision_with_reference": 0.992,
+        "context_recall": 1.0,
+        "score": 0.905,
+        "seconds": 30.286
+      },
+      "llama3.1:8b": {
+        "faithfulness": 0.912,
+        "answer_relevancy": 0.828,
+        "llm_context_precision_with_reference": 0.992,
+        "context_recall": 1.0,
+        "score": 0.933,
+        "seconds": 25.578
+      },
+      "mistral:7b": {
+        "faithfulness": 0.963,
+        "answer_relevancy": 0.845,
+        "llm_context_precision_with_reference": 0.992,
+        "context_recall": 1.0,
+        "score": 0.95,
+        "seconds": 27.857
+      },
+      "gemma2:9b": {
+        "faithfulness": 0.935,
+        "answer_relevancy": 0.804,
+        "llm_context_precision_with_reference": 0.992,
+        "context_recall": 1.0,
+        "score": 0.933,
+        "seconds": 28.563
+      },
+      "phi3.5": {
+        "faithfulness": 0.876,
+        "answer_relevancy": 0.768,
+        "llm_context_precision_with_reference": 0.992,
+        "context_recall": 1.0,
+        "score": 0.909,
+        "seconds": 59.288
+      }
+    }
+  },
+  "overrides": {
+    "study": {
+      "contest_pick": {
+        "model": "llama3.1:8b",
+        "setup": {
+          "chunking": "fixed",
+          "chunk_size": 300,
+          "search": "vector",
+          "rerank": true
+        }
+      },
+      "reason": "Chosen by hand: mistral had the best faithfulness (0.963 vs 0.912) and best overall score (0.950); llama only won the speed tie-break by 2s. Nine retrieval setups tied at 0.996, so we took the fastest tied one with hybrid search, which is safer on real PDFs."
+    }
+  }
+}

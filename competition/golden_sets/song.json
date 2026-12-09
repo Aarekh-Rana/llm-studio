@@ -1,0 +1,25 @@
+{
+  "task": "song",
+  "items": [
+    {"id": "song-01", "level": "easy", "inputs": {"topic": "a birthday party", "mood": "happy", "genre": "pop"}, "expected": "Upbeat pop lyrics with title, Verse 1, Chorus, Verse 2, Chorus, Bridge, Chorus; repeated identical chorus; clear rhymes; celebratory images."},
+    {"id": "song-02", "level": "easy", "inputs": {"topic": "summer road trip with friends", "mood": "happy", "genre": "rock"}, "expected": "Energetic rock lyrics with full verse-chorus-bridge structure, driving rhythm, rhymes, and road-trip details."},
+    {"id": "song-03", "level": "normal", "inputs": {"topic": "adopting a rescue dog", "mood": "happy", "genre": "country"}, "expected": "Country storytelling lyrics with concrete details about the dog, joyful mood, consistent rhyme and full structure."},
+    {"id": "song-04", "level": "hard", "inputs": {"topic": "finally paying off a student loan", "mood": "happy", "genre": "hip-hop"}, "expected": "Hip-hop lyrics with internal rhyme and rhythm, celebratory but grounded, full structure, no swearing."},
+    {"id": "song-05", "level": "easy", "inputs": {"topic": "saying goodbye to a best friend who is moving away", "mood": "sad", "genre": "pop"}, "expected": "Sad pop lyrics with full structure, emotion shown through images, repeated chorus, steady rhyme."},
+    {"id": "song-06", "level": "normal", "inputs": {"topic": "an old house being demolished", "mood": "sad", "genre": "folk"}, "expected": "Melancholic folk lyrics with specific memories tied to the house, full structure, gentle rhyme."},
+    {"id": "song-07", "level": "normal", "inputs": {"topic": "a rainy night after a breakup", "mood": "sad", "genre": "r&b"}, "expected": "Smooth R&B lyrics with heartbreak imagery, rain motif, repeated chorus, consistent rhythm."},
+    {"id": "song-08", "level": "hard", "inputs": {"topic": "losing a grandparent to memory loss", "mood": "sad", "genre": "country"}, "expected": "Tender, respectful country lyrics with concrete details, emotional arc, full structure, no melodrama."},
+    {"id": "song-09", "level": "easy", "inputs": {"topic": "falling in love at a coffee shop", "mood": "romantic", "genre": "pop"}, "expected": "Romantic pop lyrics with coffee-shop images, full structure, warm tone, clear rhyme."},
+    {"id": "song-10", "level": "normal", "inputs": {"topic": "a long-distance relationship", "mood": "romantic", "genre": "r&b"}, "expected": "Romantic R&B lyrics showing longing and devotion, full structure, repeated chorus."},
+    {"id": "song-11", "level": "normal", "inputs": {"topic": "growing old together", "mood": "romantic", "genre": "folk"}, "expected": "Gentle folk love song spanning years, concrete everyday details, consistent rhyme and structure."},
+    {"id": "song-12", "level": "hard", "inputs": {"topic": "two rivals who fall for each other", "mood": "romantic", "genre": "rock"}, "expected": "Rock love song with tension turning to affection, a clear story across verses, full structure."},
+    {"id": "song-13", "level": "easy", "inputs": {"topic": "the night before a big exam", "mood": "motivational", "genre": "pop"}, "expected": "Encouraging pop lyrics about studying and self-belief, full structure, catchy repeated chorus."},
+    {"id": "song-14", "level": "normal", "inputs": {"topic": "starting a small business", "mood": "motivational", "genre": "hip-hop"}, "expected": "Motivational hip-hop lyrics with hustle imagery, internal rhyme, full structure, clean language."},
+    {"id": "song-15", "level": "normal", "inputs": {"topic": "recovering from an injury", "mood": "motivational", "genre": "rock"}, "expected": "Anthemic rock lyrics about comeback and resilience, full structure, strong rhythmic chorus."},
+    {"id": "song-16", "level": "hard", "inputs": {"topic": "learning to read as an adult", "mood": "motivational", "genre": "country"}, "expected": "Respectful, inspiring country lyrics with personal story, avoids condescension, full structure."},
+    {"id": "song-17", "level": "easy", "inputs": {"topic": "cartoons on Saturday mornings", "mood": "nostalgic", "genre": "pop"}, "expected": "Nostalgic pop lyrics with childhood details (cereal, pyjamas, TV), full structure, wistful chorus."},
+    {"id": "song-18", "level": "normal", "inputs": {"topic": "a hometown you left years ago", "mood": "nostalgic", "genre": "country"}, "expected": "Nostalgic country lyrics with specific hometown places and people, full structure, bittersweet ending."},
+    {"id": "song-19", "level": "normal", "inputs": {"topic": "mixtapes from high school", "mood": "nostalgic", "genre": "rock"}, "expected": "Nostalgic rock lyrics about cassette mixtapes and teenage memories, full structure, consistent rhyme."},
+    {"id": "song-20", "level": "hard", "inputs": {"topic": "your mother's handwriting on old recipe cards", "mood": "nostalgic", "genre": "folk"}, "expected": "Delicate folk lyrics built around one central image, emotional depth, full structure and rhyme."}
+  ]
+}
