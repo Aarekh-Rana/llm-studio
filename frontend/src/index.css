@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: "Outfit", system-ui, sans-serif;
+  background: #faf7f2;
+  color: #1c1917;
+}
+
+/* Inputs inside a themed task screen pick up that task's colours. */
+.themed-input {
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 2px solid color-mix(in srgb, var(--accent) 25%, transparent);
+  background: var(--surface);
+  color: var(--ink);
+  padding: 0.65rem 0.9rem;
+  font-family: var(--body);
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.themed-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+/* Markdown output for Study Buddy */
+.markdown h1, .markdown h2, .markdown h3 {
+  font-family: var(--heading);
+  margin: 1.1em 0 0.4em;
+  line-height: 1.2;
+}
+.markdown h1 { font-size: 1.6rem; }
+.markdown h2 { font-size: 1.35rem; }
+.markdown h3 { font-size: 1.15rem; }
+.markdown p { margin: 0.5em 0; }
+.markdown ul, .markdown ol { margin: 0.4em 0 0.4em 1.3em; }
+.markdown ul { list-style: disc; }
+.markdown ol { list-style: decimal; }
+.markdown strong { color: var(--accent); }
+
+.cursor-blink::after {
+  content: "▍";
+  margin-left: 2px;
+  color: var(--accent);
+  animation: blink 1s steps(2) infinite;
+}
+@keyframes blink { to { opacity: 0; } }
