@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# runtime data: uploads, FAISS indexes, contest outputs, MLflow runs
+data/
+competition/outputs/
+mlruns/
+mlartifacts/
+
+frontend/node_modules/
+frontend/dist/
+.deepeval/
+mlflow.db
